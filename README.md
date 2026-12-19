@@ -37,7 +37,7 @@ Usuario ──► Streamlit (app.py) ──► Supabase Auth (registro / login)
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 cp .env.example .env        # completa los valores
-# coloca tus PDF/TXT en ./docs
+# coloque sus PDF/TXT en ./docs, igual yo dejé subidos unos pdfs de prueba que usé
 python ingest.py            # una sola vez (o cuando cambien los documentos)
 streamlit run app.py
 ```
